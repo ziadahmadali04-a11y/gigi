@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Love Areej ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Lock Screen -->
+    <div id="lockScreen" class="lock-screen active">
+        <div class="lock-container">
+            <div class="lock-content">
+                <h1 class="lock-title">✨ Enter the Secret ✨</h1>
+                <p class="lock-message">Enter the secret to unlock my heart ❤️</p>
+                
+                <div class="floating-hearts-lock">
+                    <div class="heart">❤️</div>
+                    <div class="heart">💕</div>
+                    <div class="heart">💖</div>
+                    <div class="heart">💗</div>
+                    <div class="heart">💝</div>
+                </div>
+
+                <input 
+                    type="password" 
+                    id="passwordInput" 
+                    class="password-input" 
+                    placeholder="✨ Type the secret ✨"
+                    autocomplete="off"
+                >
+                
+                <button id="unlockBtn" class="unlock-btn">Unlock 🔓</button>
+                <p id="errorMessage" class="error-message"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="main-content">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <h2 class="nav-title">My Love Story ❤️</h2>
+                <button class="music-toggle" id="musicToggle" title="Toggle Music">🎵</button>
+            </div>
+        </nav>
+
+        <!-- Animated Hearts Background -->
+        <div class="hearts-background">
+            <div class="heart-bg">❤️</div>
+            <div class="heart-bg">💕</div>
+            <div class="heart-bg">💖</div>
+            <div class="heart-bg">💗</div>
+            <div class="heart-bg">💝</div>
+            <div class="heart-bg">❤️</div>
+            <div class="heart-bg">💕</div>
+            <div class="heart-bg">💖</div>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">To My Love</h1>
+                <h2 class="hero-subtitle">Areej ❤️</h2>
+                <p class="hero-tagline">My Queen Gigi 👑</p>
+                <button class="cta-button" onclick="document.getElementById('message').scrollIntoView({behavior: 'smooth'})">
+                    Tap for Love 💖
+                </button>
+            </div>
+            <div class="floating-elements">
+                <div class="float-heart">💕</div>
+                <div class="float-heart">💖</div>
+                <div class="float-heart">💗</div>
+            </div>
+        </section>
+
+        <!-- Love Message Section -->
+        <section id="message" class="message-section">
+            <div class="message-container">
+                <h2 class="section-title">A Message From My Heart</h2>
+                <div class="typing-text" id="typingText"></div>
+                <div class="decorative-line"></div>
+            </div>
+        </section>
+
+        <!-- Reasons Section -->
+        <section id="reasons" class="reasons-section">
+            <div class="reasons-container">
+                <h2 class="section-title">Why I Love You 💕</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-icon">✨</div>
+                        <h3>Your Smile</h3>
+                        <p>Your smile lights up my whole world and makes every moment magical.</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">💫</div>
+                        <h3>Your Kindness</h3>
+                        <p>Your compassionate heart and generosity inspire me every single day.</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">👑</div>
+                        <h3>Your Strength</h3>
+                        <p>Your inner strength and resilience make you truly remarkable and admirable.</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">🌹</div>
+                        <h3>Your Beauty</h3>
+                        <p>Both inside and out, you are the most beautiful person I've ever known.</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">🎶</div>
+                        <h3>Your Laugh</h3>
+                        <p>Your laughter is the sweetest music that fills my heart with joy.</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">💎</div>
+                        <h3>Being with You</h3>
+                        <p>Every moment spent with you is a precious treasure I hold dear.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memories/Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="gallery-container">
+                <h2 class="section-title">Our Precious Moments 📸</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>🌹</span>
+                        </div>
+                        <p>Our First Moment</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>💑</span>
+                        </div>
+                        <p>Together Forever</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>✨</span>
+                        </div>
+                        <p>Magic Between Us</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>🌟</span>
+                        </div>
+                        <p>You're My Star</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>🎪</span>
+                        </div>
+                        <p>Happy Days</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <span>💫</span>
+                        </div>
+                        <p>Forever & Always</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surprise Section -->
+        <section id="surprise" class="surprise-section">
+            <div class="surprise-container">
+                <button class="surprise-btn" onclick="revealSurprise()">
+                    🎁 Click for a Surprise 🎁
+                </button>
+                <div id="surpriseContent" class="surprise-content hidden">
+                    <h2>✨ A Secret Love Message ✨</h2>
+                    <p class="surprise-message">
+                        Areej, my love... You are my greatest adventure, my deepest dream, and my forever after. 
+                        Every heartbeat carries your name, every smile holds your memory, and every moment with you 
+                        feels like a beautiful forever I never want to end. You don't just have my heart - you are my heart. 
+                        I love you more than words could ever express. 💕
+                    </p>
+                    <div class="surprise-decorations">
+                        <span>💕</span>
+                        <span>✨</span>
+                        <span>💖</span>
+                        <span>🌹</span>
+                        <span>💗</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with 💕 for Areej (Gigi)</p>
+            <p class="footer-date">Forever Yours ❤️</p>
+        </footer>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
